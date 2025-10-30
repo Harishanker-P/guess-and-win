@@ -157,7 +157,7 @@ Contributions, issues, and feature requests are welcome!
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Harishanker P**
 - GitHub: [@Harishanker-P](https://github.com/harishanker-p)
 
 ## 🎉 Acknowledgments
